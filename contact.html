@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me - Farah Mohammad Abughoush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contact-container">
+    <h1>Contact Me</h1>
+
+    <form id="contactForm">
+        <!-- الاسم الكامل -->
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Your full name">
+
+        <!-- البريد الإلكتروني -->
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="Your email">
+
+        <!-- الدولة -->
+        <label for="country">Country:</label>
+        <input type="text" id="country" name="country" placeholder="Your country">
+
+        <!-- التعليقات -->
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="comments" placeholder="Your comments"></textarea>
+
+        <!-- زر الإرسال -->
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<!-- JavaScript للتحقق من ملء الحقول -->
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault(); // منع الإرسال الفعلي
+    const fullname = document.getElementById('fullname').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const country = document.getElementById('country').value.trim();
+    const comments = document.getElementById('comments').value.trim();
+
+    if(!fullname || !email || !country || !comments){
+        alert("Please fill in all fields before submitting.");
+        return;
+    }
+
+    alert("Form submitted successfully! Thank you.");
+    // إعادة تعيين النموذج بعد الإرسال
+    document.getElementById('contactForm').reset();
+});
+</script>
+
+</body>
+</html>

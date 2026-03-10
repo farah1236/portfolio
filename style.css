@@ -1,0 +1,292 @@
+/* ---- العناوين الرئيسية ---- */
+h2 {
+    color: #ffffff;                    /* نص أبيض */
+    -webkit-text-stroke: 1px #000000; /* حد أسود حول النص */
+    text-shadow: 1px 1px 2px #000000; /* توهج خفيف لزيادة الوضوح */
+}
+
+/* ---- خلفية الصفحة ---- */
+body {
+    background-color: #fffacd; /* أصفر فاتح */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* الصورة */
+.profile img {
+    border-radius: 10px;
+    border: 3px solid #555;
+    margin-bottom: 20px;
+}
+
+/* العناوين داخل profile */
+.profile h1, .profile h3 {
+    color: #ffffff;
+    -webkit-text-stroke: 1px #000000;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+/* رابط البريد */
+.profile a {
+    color: #ffffff;
+    -webkit-text-stroke: 0.5px #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+.profile a:hover {
+    color: #ffeb3b;
+}
+
+/* Soft Skills */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    display: inline-block;
+    background-color: #f5d76e;
+    color: #ffffff;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* أدوات */
+.tools-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.tool {
+    background-color: #f4b942;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.tool a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* ---- خط فاصل أكبر ---- */
+.separator {
+    width: 400px;
+    height: 6px;
+    margin: 40px auto;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #fffacd, #fff700, #fffacd);
+    box-shadow: 0 0 15px #fffacd, 0 0 30px #fff700, 0 0 45px #fffacd;
+}
+
+/* ---- صندوق المستقبل ---- */
+.future-box {
+    background-color: #fffacd;
+    width: 40%;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #fffacd, 0 0 50px #fffacd, 0 0 75px #fff700;
+    float: left;
+    margin-right: 20px;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.future-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px #fffacd, 0 0 70px #fffacd, 0 0 100px #fff700;
+}
+
+.future-box h2 {
+    font-size: 36px;
+    color: #ffffff;
+    -webkit-text-stroke: 1px #000000;
+    text-shadow: 2px 2px 3px #000000;
+    margin-bottom: 15px;
+}
+
+.future-box p {
+    font-size: 20px;
+    color: #ffffff;
+    -webkit-text-stroke: 0.8px #000000;
+    text-shadow: 1px 1px 2px #000000;
+    line-height: 1.6;
+}
+
+/* ---- صندوق البريد ---- */
+.email-box {
+    background-color: #fffacd;
+    width: 40%;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #fffacd, 0 0 50px #fffacd, 0 0 75px #fff700;
+    float: right;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.email-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px #fffacd, 0 0 70px #fffacd, 0 0 100px #fff700;
+}
+
+.email-box h2 {
+    font-size: 36px;
+    color: #ffffff;
+    -webkit-text-stroke: 1px #000000;
+    text-shadow: 2px 2px 3px #000000;
+    margin-bottom: 15px;
+}
+
+.email-box p {
+    font-size: 20px;
+}
+
+.email-box a {
+    color: #ffffff;
+    -webkit-text-stroke: 0.8px #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.email-box a:hover {
+    color: #ffeb3b;
+}
+
+/* ---- مسح float بعد الأقسام ---- */
+body::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* ---- صفحة Contact Me ---- */
+.contact-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fffacd;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #fffacd, 0 0 50px #fffacd, 0 0 75px #fff700;
+    text-align: left;
+}
+
+.contact-container h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #ffffff;
+    -webkit-text-stroke: 1px #000000;
+    text-shadow: 2px 2px 3px #000000;
+    margin-bottom: 30px;
+}
+
+/* Labels */
+.contact-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Inputs and Textarea */
+.contact-container input[type="text"],
+.contact-container input[type="email"],
+.contact-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 2px solid #fffacd;
+    box-shadow: 0 0 5px #fffacd, 0 0 10px #fffacd;
+    font-size: 16px;
+    resize: vertical;
+}
+
+/* زر الإرسال */
+.contact-container button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #fffacd;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #fffacd, 0 0 30px #fffacd, 0 0 45px #fff700;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-container button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #fffacd, 0 0 50px #fffacd, 0 0 75px #fff700;
+}
+
+/* ---- زر أعلى يمين الصفحة ---- */
+.top-nav {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.top-nav a {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #fffacd;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 15px;
+    -webkit-text-stroke: 0.5px #000000;
+    box-shadow: 0 0 20px #fffacd, 0 0 40px #fffacd, 0 0 60px #fff700;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.top-nav a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px #fffacd, 0 0 70px #fffacd, 0 0 100px #fff700;
+    background-color: #ffeb3b;
+}
+
+/* ---- Footer ---- */
+footer {
+    background-color: #fffacd;
+    padding: 20px 0;
+    text-align: center;
+    clear: both;
+    box-shadow: 0 -5px 20px #fffacd, 0 -5px 40px #fffacd, 0 -5px 60px #fff700;
+    margin-top: 50px;
+}
+
+.footer-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+    -webkit-text-stroke: 0.5px #000000;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffeb3b;
+    transform: scale(1.1);
+}
+
+footer p {
+    margin-top: 10px;
+    color: #ffffff;
+    font-size: 14px;
+    -webkit-text-stroke: 0.3px #000000;
+}
